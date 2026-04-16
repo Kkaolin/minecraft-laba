@@ -1,0 +1,27 @@
+name: LevelSystem
+version: 1.0
+main: ru.myplugin.levels.LevelSystemPlugin
+api-version: '1.21'
+author: YourName
+description: Система уровней, наград и книги прогресса
+
+commands:
+  level:
+    description: Показать свой прогресс
+    usage: /level
+  progressbook:
+    description: Получить книгу прогресса снова
+    usage: /progressbook
+  levelreload:
+    description: Перезагрузить конфиг
+    usage: /levelreload
+    permission: levels.admin
+  leveltest:
+    description: Тестовые команды для проверки
+    usage: /leveltest
+    permission: levels.admin
+
+permissions:
+  levels.admin:
+    description: Админские команды
+    default: op

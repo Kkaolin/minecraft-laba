@@ -1,0 +1,35 @@
+exp:
+  base-exp-to-level: 100
+  growth-per-level: 35
+  level-exp-bonus-percent: 2.0
+
+stats:
+  damage-per-level: 0.5
+  movement-speed-per-level: 0.002
+  break-speed-per-level: 0.01
+  health-per-5-levels: 2.0
+
+book:
+  slot: 8
+  title: "Книга прогресса"
+  author: "Server"
+
+effects:
+  particles-above-level-25: true
+  water-breathing-level: 30
+
+mob-exp:
+  ZOMBIE: 10
+  SKELETON: 12
+  CREEPER: 15
+  SPIDER: 8
+  ENDERMAN: 25
+
+block-exp:
+  COAL_ORE: 5
+  IRON_ORE: 10
+  GOLD_ORE: 15
+  DIAMOND_ORE: 25
+  EMERALD_ORE: 30
+  DEEPSLATE_DIAMOND_ORE: 30
+  DEEPSLATE_EMERALD_ORE: 35
